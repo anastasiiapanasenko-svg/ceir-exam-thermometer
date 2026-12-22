@@ -8,7 +8,7 @@
 
 $$
 \begin{aligned}
-B_0 =\;& (\overline{C_1} \land \overline{C_4} \land \overline{C_5} \land C_7 \land \overline{C_8}) \lor (\overline{C_1} \land C_3 \land \overline{C_4} \land \overline{C_6} \land \overline{C_8}) \lor (C_1 \land C_6 \land C_7 \land \overline{C_8}) \\
+B_0 =\& (\overline{C_1} \land \overline{C_4} \land \overline{C_5} \land C_7 \land \overline{C_8}) \lor (\overline{C_1} \land C_3 \land \overline{C_4} \land \overline{C_6} \land \overline{C_8}) \lor (C_1 \land C_6 \land C_7 \land \overline{C_8}) \\
 &\lor (\overline{C_1} \land C_2 \land \overline{C_7} \land \overline{C_8}) \lor (C_1 \land \overline{C_2} \land \overline{C_8}) \lor (C_2 \land \overline{C_5} \land C_6 \land \overline{C_8}) \lor (\overline{C_2} \land C_5 \land C_7 \land \overline{C_8})
 \end{aligned}
 $$
