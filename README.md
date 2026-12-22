@@ -1,1 +1,1 @@
-# ceir-exam-thermometer
+# Логіка для B0
