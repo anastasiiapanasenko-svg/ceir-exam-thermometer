@@ -12,7 +12,9 @@
   * **`thermometer.dig`** - цифрова схема шифратора для програми **Digital** з автоматизованим тестом `EncoderTest`.
   * **`falstad_ntc_lm393.jpg`** - аналогова модель каналу порівняння (дільник NTC + компаратор LM393) у **Falstad CircuitJS** та інтерактивне посилання на неї в `sim/README.md`.
   * [`analyzer/`](analyzer/) - запис і розшифровка 4 каналів (`B0`, `B1`, `B2`, `LED8`/`B3`) із логічного аналізатора **Kingst LA1010** (`KingstVIS`).
-
+ ## Відеодемонстрація
+ * **Коротка демонстрація роботи схеми (1–2 хв, без озвучки):** [Дивитися на Google Диску](https://drive.google.com/file/d/12DxmPVC-wX_jJlBGvzTxIg0iEAX-jU5H/view?usp=sharing)
+ * **Розмовне пояснення проєкту (5–10 хв):** [Дивитися на Google Диску](https://drive.google.com/file/d/1SdrYsFTVfjsnwuPXZ0SWlw7aZ0CRt9eG/view?usp=sharing)
 
 ## Зведена система логічних функцій
 
