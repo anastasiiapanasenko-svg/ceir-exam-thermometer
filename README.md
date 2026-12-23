@@ -17,10 +17,10 @@
  * **Розмовне пояснення проєкту (5-10 хв):** [Дивитися на Google Диску](https://drive.google.com/file/d/1SdrYsFTVfjsnwuPXZ0SWlw7aZ0CRt9eG/view?usp=sharing)
 ## Презентація проєкту
 * **Презентація для захисту (8 слайдів, 5-7 хв):** [8-рівневий цифровий термометр.pdf](./presentation/8-рівневий%20цифровий%20термометр.pdf)
-## Зведена система логічних функцій
-## Принципова схема (KiCad)
+* ## Принципова схема (KiCad)
 * **Фінальна схема KiCad:** [thermometer_ntc_(фінальна).kicad_sch](./kicad/thermometer_ntc_(фінальна).kicad_sch)
 * **Перегляд у PDF:** [thermometer_ntc_(фінальна).pdf](./kicad/thermometer_ntc_(фінальна).pdf)
+## Зведена система логічних функцій
 
 $$
 \begin{aligned}
